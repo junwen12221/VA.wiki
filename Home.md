@@ -27,16 +27,3 @@ VA ,MySQL Client XA Transcation Tools Based on Vertx.(incubate)
 ![](https://raw.githubusercontent.com/wiki/junwen12221/VA/img/18.PNG)
 ![](https://raw.githubusercontent.com/wiki/junwen12221/VA/img/19.PNG)
 
-
-
-
-###### License
-
-GNU GENERAL PUBLIC LICENSE
-
-
-
-
-###### License
-
-GNU GENERAL PUBLIC LICENSE
